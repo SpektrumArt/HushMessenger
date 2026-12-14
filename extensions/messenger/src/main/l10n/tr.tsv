@@ -1224,3 +1224,27 @@ ios_bars.title	Yarı saydam sohbet çubukları
 ios_bars.description	Sohbetin üst çubuğu ve mesaj kutusu yarı saydam olur, mesajlar altlarından kayar ve bulanık görünür, iPhone'daki çubuklar gibi. Android 12 veya sonrası gerekir.
 refresh_rate.title	Ekran yenileme hızı
 refresh_rate.description	Bir Messenger ekranı her açıldığında ekrandan aşağıda seçtiğin yenileme hızını ister, örneğin pil tasarrufu için 60 Hz ya da daha akıcı kaydırma için ekranının en yüksek hızı. Telefonun yine de bunu yok sayabilir, örneğin güç tasarrufu modunda ya da kendi hareket akıcılığı ayarı hızı sınırladığında.
+individual_contact_ringtones.title	Kişiye özel arama zil sesleri
+individual_contact_ringtones.description	Son bire bir arayanlara Android zil seslerinden veya MP3, OGG ya da WAV dosyasından özel bir zil sesi atar. Grup aramaları ve arayanın net belirlenemediği aramalar Messenger sesini kullanır. Bir kişiyi sıfırlayarak Messenger sesine dönebilirsin.
+individual_ringtones_help	Bu ayar açıkken tanınan bire bir arayanlar aramadan sonra burada görünür. Android zil sesi veya en fazla %1$d MB olan MP3, OGG ya da WAV dosyası seç. Android, atanan her zil sesi için ayrı bir arama bildirim kanalı kullanır. Grup aramaları ve arayanın net belirlenemediği aramalar Messenger’ın özgün sesini kullanır.
+individual_ringtones_empty	Tanınan bire bir arayanlar aramadan sonra burada görünür.
+individual_ringtones_assigned	Kişiye özel zil sesi
+individual_ringtones_messenger	Messenger sesi
+individual_ringtones_choose	Seç
+individual_ringtones_preview	Önizle
+individual_ringtones_reset	Messenger sesini kullan
+individual_ringtones_system	Android zil sesi
+individual_ringtones_file	Ses dosyası (MP3, OGG veya WAV)
+individual_ringtones_choose_title	Zil sesi seç
+individual_ringtones_picker_failed	Zil sesi seçici açılamadı.
+individual_ringtones_permission_denied	Android 9’da ses dosyası kopyalamak için depolama erişimine izin ver.
+individual_ringtones_saved	Zil sesi kaydedildi.
+individual_ringtones_not_saved	Zil sesi kaydedilemedi.
+individual_ringtones_too_large	Ses dosyaları en fazla %1$d MB olabilir.
+individual_ringtones_invalid_audio	Bu dosya oynatılabilir bir MP3, OGG veya WAV değil.
+individual_ringtones_unreadable	Ses dosyası açılamadı veya çalınamadı.
+individual_ringtones_preview_title	Bu zil sesini dinlemek ister misin?
+individual_ringtones_preview_help	Ses en fazla 20 saniye çalar. Bu kişi için kullanmak üzere kaydet veya kopyayı silmek için iptal et.
+individual_ringtones_save	Zil sesini kaydet
+individual_ringtones_cancel	İptal
+individual_ringtones_reset_done	Messenger’ın özgün sesi yeniden kullanılacak.

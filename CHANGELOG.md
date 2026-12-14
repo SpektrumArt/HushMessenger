@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### New
+
+- **Individual Contact Ringtones** adds a Calls control with the recent one-to-one callers Messenger identifies while the control is on. Assign an Android ringtone or import an MP3, OGG or WAV file, preview it, and reset any caller to Messenger's sound. Assignments use Messenger's numeric caller ID, so a display-name change keeps the same tone. Group calls and calls without one clear caller keep Messenger's notification channel. The feature routes only the incoming call notification, so QuietCalls and Quiet mode can still keep calls quiet. Imported audio is kept in `Ringtones/HushMessenger`; preferences contain only the URI and channel settings.
+
 ### Checks
 
 - For developers, the release walk now moves a walk-list device that a retarget left on an older Messenger build up to the newest stock build in place, instead of passing it over. A device whose own build goes back on after the walk is still passed over. For 0.33.0 the emulator had to be moved to 590 by hand before it could walk.

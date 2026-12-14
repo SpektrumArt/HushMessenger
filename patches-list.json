@@ -3921,6 +3921,63 @@
             "options": []
         },
         {
+            "name": "Individual Contact Ringtones",
+            "description": "Gives recent one-to-one callers their own ringtone, from Android's ringtone picker or an MP3, OGG or WAV file. Group and unrecognized calls keep Messenger's sound. Reset a person to use Messenger's sound again. Starts off. Turn it on in HushMessenger settings > Controls.",
+            "default": true,
+            "category": "Calls",
+            "dependencies": [
+                {
+                    "type": "Patch",
+                    "name": null,
+                    "description": "Load HushMessenger runtime controls",
+                    "dependencies": [
+                        {
+                            "type": "Patch",
+                            "name": null,
+                            "description": "Install HushMessenger settings",
+                            "dependencies": []
+                        }
+                    ]
+                },
+                {
+                    "type": "Patch",
+                    "name": null,
+                    "description": "Record HushMessenger capability: individual_contact_ringtones",
+                    "dependencies": [
+                        {
+                            "type": "Patch",
+                            "name": null,
+                            "description": "Install HushMessenger settings",
+                            "dependencies": []
+                        }
+                    ]
+                }
+            ],
+            "compatiblePackages": [
+                {
+                    "packageName": "com.facebook.orca",
+                    "name": "Messenger",
+                    "description": null,
+                    "apkFileType": "APK",
+                    "appIconColor": "#0084FF",
+                    "signatures": [
+                        "911d604446084ca7f4760b775bfc160fa8702441240a7258645d7a72c4312d27",
+                        "e3f9e1e0cf99d0e56a055ba65e241b3399f7cea524326b0cdd6ec1327ed0fdc1"
+                    ],
+                    "targets": [
+                        {
+                            "version": "590.0.0.61.199",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": "Stock builds 348023504, 348023523, 348023594 and 348023597; checked again during patching"
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
             "name": "Install beside Meta apps",
             "description": "Lets your patched Messenger install next to Facebook and other Meta apps. Without it, the apps can clash over shared permissions and the install can stop at a blank screen. Works as soon as you patch it in, with no switch.",
             "default": true,

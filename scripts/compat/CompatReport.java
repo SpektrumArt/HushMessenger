@@ -261,6 +261,7 @@ public class CompatReport {
         PATCHES.put("Hide messages with your words", List.of("unsent_indicator", "message_log", "quiet_log_drop"));
         PATCHES.put("Auto reply", List.of("auto_reply"));
         PATCHES.put("Quiet incoming calls", List.of("quiet_call_ring", "quiet_call_notification"));
+        PATCHES.put("Individual Contact Ringtones", List.of("quiet_call_ring", "quiet_call_notification"));
         PATCHES.put("Quiet mode", List.of("quiet_mode", "quiet_call_ring", "quiet_call_notification"));
         PATCHES.put("Android Auto messages", List.of("car_messages", "car_extension_gate"));
         PATCHES.put("Search saved messages", List.of("local_chat_search"));

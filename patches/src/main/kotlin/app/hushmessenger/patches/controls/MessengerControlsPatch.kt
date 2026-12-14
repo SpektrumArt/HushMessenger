@@ -156,6 +156,17 @@ internal fun Document.addFeature(key: String) {
     })
 }
 
+internal fun Document.addPermission(name: String, maxSdk: Int? = null) {
+    val permissions = getElementsByTagName("uses-permission")
+    if ((0 until permissions.length).any { (permissions.item(it) as Element).getAttribute("android:name") == name }) return
+    val permission = createElement("uses-permission").apply {
+        setAttribute("android:name", name)
+        if (maxSdk != null) setAttribute("android:maxSdkVersion", maxSdk.toString())
+    }
+    val application = getElementsByTagName("application").item(0)
+    if (application == null) documentElement.appendChild(permission) else documentElement.insertBefore(permission, application)
+}
+
 /** The checks [hook]'s method has to pass before its control makes any edit. It edits nothing. */
 internal fun MutableMethod.validateHook(hook: String) {
     if (hook in pluginGates) validatePluginGate()
@@ -977,6 +988,12 @@ val autoReplyPatch = controlPatch("auto_reply", "Auto reply",
 val quietIncomingCallsPatch = controlPatch("quiet_calls", "Quiet incoming calls",
     "Calls still come in, but Messenger doesn't ring, vibrate or pop the call up over your screen. The call waits in the notification shade with Answer and Decline. A call you miss still shows in the chat. Only chosen chats keeps this to the chats you pick, and every other call rings. If the Facebook app is on your phone, it can still ring for the same call.", "Calls",
     QUIET_CALL_RING, QUIET_CALL_NOTIFICATION)
+@Suppress("unused")
+val individualContactRingtonesPatch = controlPatch("individual_contact_ringtones", "Individual Contact Ringtones",
+    "Gives recent one-to-one callers their own ringtone, from Android's ringtone picker or an MP3, OGG or WAV file. Group and unrecognized calls keep Messenger's sound. Reset a person to use Messenger's sound again.", "Calls",
+    QUIET_CALL_RING, QUIET_CALL_NOTIFICATION, manifest = {
+        addPermission("android.permission.WRITE_EXTERNAL_STORAGE", 28)
+    })
 @Suppress("unused")
 val quietModePatch = controlPatch("quiet_mode", "Quiet mode",
     "A break from Messenger. Pick 15 minutes, an hour, two hours, eight hours or until you end it yourself, and nothing from Messenger makes a sound or vibrates for that long. Messages and calls still arrive and wait in the notification shade, so nothing goes missing. Every night, under it, does the same between two times you pick. Anyone on your Special contacts list still comes through.", "Notifications",

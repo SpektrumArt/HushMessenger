@@ -6,6 +6,7 @@ import android.content.Context;
 import android.content.SharedPreferences;
 import android.os.SystemClock;
 import java.util.ArrayList;
+import java.util.Collection;
 import java.util.List;
 
 /**
@@ -67,6 +68,12 @@ public final class QuietCalls {
         }
     }
 
+    /** Same event as {@link #incoming(String, long)}, with participants to reject group and unknown callers. */
+    public static void incomingCall(Collection<?> participants, String thread, long caller) {
+        incoming(thread, caller);
+        IndividualRingtones.incoming(participants, caller);
+    }
+
     /** The thread for a group or a chat Messenger names, otherwise the person calling. Null with neither. */
     static String chatKey(String thread, long caller) {
         if (thread != null && !thread.trim().isEmpty()) return thread.trim();
@@ -78,13 +85,18 @@ public final class QuietCalls {
         if (notification == null || context == null) return notification;
         try {
             if (!isIncomingCall(notification)) return notification;
-            noteName(callerName(notification));
-            if (!Settings.quietIncomingCalls()) return notification;
-            // The builder adopts the notification and writes into it, so the result is the same object Messenger posts.
-            return Notification.Builder.recoverBuilder(context, notification)
-                .setGroup(GROUP)
-                .setGroupAlertBehavior(Notification.GROUP_ALERT_SUMMARY)
-                .build();
+            String name = callerName(notification);
+            noteName(name);
+            IndividualRingtones.noteNotification(notification, name);
+            if (Settings.quietIncomingCalls()) {
+                // The builder adopts the notification and writes into it, so the result is the same object Messenger posts.
+                return Notification.Builder.recoverBuilder(context, notification)
+                    .setGroup(GROUP)
+                    .setGroupAlertBehavior(Notification.GROUP_ALERT_SUMMARY)
+                    .build();
+            }
+            // Routing applies only when QuietCalls and Quiet mode let this call make a sound.
+            return IndividualRingtones.route(notification, context);
         } catch (RuntimeException error) {
             Settings.hookFailed(KEY, "Couldn't quiet the incoming call notification", error);
             return notification;

@@ -1224,3 +1224,27 @@ ios_bars.title	Barras del chat translúcidas
 ios_bars.description	La barra de arriba del chat y la caja de mensajes se vuelven translúcidas, con los mensajes pasando por debajo y asomando borrosos, como lo hacen las barras de un iPhone. Necesita Android 12 o posterior.
 refresh_rate.title	Frecuencia de actualización de la pantalla
 refresh_rate.description	Pide a la pantalla la frecuencia de actualización que elijas abajo cada vez que se abre una pantalla de Messenger, como 60 Hz para ahorrar batería o la más rápida de tu pantalla para un desplazamiento más fluido. El teléfono aún puede ignorarla, por ejemplo en modo de ahorro de energía o cuando su propio ajuste de fluidez de movimiento limita la frecuencia.
+individual_contact_ringtones.title	Tonos de llamada por contacto
+individual_contact_ringtones.description	Asigna un tono propio a las llamadas recientes de una sola persona, con un tono de Android o un archivo MP3, OGG o WAV. Las llamadas grupales y las que no identifican a una persona mantienen el sonido de Messenger. Restablece un contacto para volver al sonido de Messenger.
+individual_ringtones_help	Los contactos reconocidos de llamadas individuales aparecen aquí después de llamar mientras este ajuste esté activado. Elige un tono de Android o un archivo MP3, OGG o WAV de hasta %1$d MB. Android usa un canal de notificación de llamadas separado para cada tono asignado. Las llamadas grupales y las que no identifican claramente a una persona mantienen el sonido original de Messenger.
+individual_ringtones_empty	Los contactos reconocidos de llamadas individuales aparecerán aquí después de llamar.
+individual_ringtones_assigned	Tono individual
+individual_ringtones_messenger	Sonido de Messenger
+individual_ringtones_choose	Elegir
+individual_ringtones_preview	Escuchar
+individual_ringtones_reset	Usar el sonido de Messenger
+individual_ringtones_system	Tono de Android
+individual_ringtones_file	Archivo de audio (MP3, OGG o WAV)
+individual_ringtones_choose_title	Elegir un tono
+individual_ringtones_picker_failed	No se pudo abrir el selector de tonos.
+individual_ringtones_permission_denied	Permite el acceso al almacenamiento para copiar un archivo de audio en Android 9.
+individual_ringtones_saved	Tono guardado.
+individual_ringtones_not_saved	No se pudo guardar ese tono.
+individual_ringtones_too_large	Los archivos de audio pueden tener hasta %1$d MB.
+individual_ringtones_invalid_audio	El archivo no es un MP3, OGG o WAV reproducible.
+individual_ringtones_unreadable	No se pudo abrir ni reproducir ese archivo de audio.
+individual_ringtones_preview_title	¿Quieres escuchar este tono?
+individual_ringtones_preview_help	El sonido se reproduce durante un máximo de 20 segundos. Guárdalo para usarlo con este contacto o cancela para descartar la copia.
+individual_ringtones_save	Guardar tono
+individual_ringtones_cancel	Cancelar
+individual_ringtones_reset_done	Se volverá a usar el sonido original de Messenger.

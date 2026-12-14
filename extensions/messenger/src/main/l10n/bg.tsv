@@ -1224,3 +1224,27 @@ ios_bars.title	Полупрозрачни ленти в чата
 ios_bars.description	Горната лента на чата и полето за съобщение стават прозрачни, а съобщенията се превъртат под тях и прозират размазани, както при лентите на iPhone. Нужен е Android 12 или по-нов.
 refresh_rate.title	Честота на опресняване
 refresh_rate.description	Иска от екрана честотата на опресняване, която изберете по-долу, всеки път, когато се отвори екран на Messenger, например 60 Hz за пестене на батерия или най-високата, която екранът поддържа, за по-плавно превъртане. Телефонът ви пак може да я отмени, например в режим за пестене на енергия или когато собствената му настройка за плавност на движението ограничава честотата.
+individual_contact_ringtones.title	Индивидуални мелодии за контакти
+individual_contact_ringtones.description	Дава на последните разпознати обаждащи се със самостоятелен чат собствена мелодия от Android или от MP3, OGG или WAV файл. Груповите обаждания и обажданията без ясно разпознат човек запазват звука на Messenger. Нулирайте настройката, за да върнете звука на Messenger.
+individual_ringtones_help	Разпознатите обаждащи се в разговори с един човек се показват тук след обаждане, докато настройката е включена. Изберете мелодия от Android или MP3, OGG или WAV файл до %1$d MB. Android използва отделен канал за известия за обаждания за всяка мелодия. Груповите обаждания и обажданията без ясно разпознат човек запазват оригиналния звук на Messenger.
+individual_ringtones_empty	Разпознатите обаждащи се в разговори с един човек ще се показват тук след обаждане.
+individual_ringtones_assigned	Индивидуална мелодия
+individual_ringtones_messenger	Звукът на Messenger
+individual_ringtones_choose	Избор
+individual_ringtones_preview	Прослушване
+individual_ringtones_reset	Използвай звука на Messenger
+individual_ringtones_system	Мелодия от Android
+individual_ringtones_file	Аудиофайл (MP3, OGG или WAV)
+individual_ringtones_choose_title	Избор на мелодия
+individual_ringtones_picker_failed	Изборът на мелодия не може да се отвори.
+individual_ringtones_permission_denied	Разрешете достъп до хранилището, за да копирате аудиофайл в Android 9.
+individual_ringtones_saved	Мелодията е запазена.
+individual_ringtones_not_saved	Мелодията не може да бъде запазена.
+individual_ringtones_too_large	Аудиофайлът може да е най-много %1$d MB.
+individual_ringtones_invalid_audio	Този файл не е възпроизвеждаем MP3, OGG или WAV файл.
+individual_ringtones_unreadable	Аудиофайлът не може да се отвори или възпроизведе.
+individual_ringtones_preview_title	Да прослушате ли тази мелодия?
+individual_ringtones_preview_help	Звукът се възпроизвежда до 20 секунди. Запазете го за този контакт или отменете, за да изтриете копието.
+individual_ringtones_save	Запазване на мелодията
+individual_ringtones_cancel	Отказ
+individual_ringtones_reset_done	Отново ще се използва оригиналният звук на Messenger.

@@ -43,7 +43,7 @@ internal const val RTC_NOTIFICATION_SERVICE = "Lcom/facebook/rtc/notification/Rt
 internal const val QUIET_CALLS_HELPER = "Lapp/hushmessenger/extension/QuietCalls;"
 internal const val QUIET_CALL_NOTIFICATION_CALL =
     "$QUIET_CALLS_HELPER->incomingNotification(Landroid/app/Notification;Landroid/content/Context;)Landroid/app/Notification;"
-internal const val QUIET_CALL_CHAT_CALL = "$QUIET_CALLS_HELPER->incoming(Ljava/lang/String;J)V"
+internal const val QUIET_CALL_CHAT_CALL = "$QUIET_CALLS_HELPER->incomingCall(Ljava/util/Collection;Ljava/lang/String;J)V"
 
 /** The extension's answer on whether this call may come in quietly, and the mark that the ring hook is already in. */
 internal const val QUIET_CALLS_DECISION = "$SETTINGS->quietIncomingCalls()Z"
@@ -114,22 +114,25 @@ private fun List<Instruction>.loggedFlag(logged: Int): Int? {
 
 /**
  * Where the guard goes, the ringtone-off flag it sets, and the skip block that flag's branch lands on. [chat] is the
- * call's chat lookup and [thread] the first of its thread id and caller id registers.
+ * call's chat lookup, [participants] its participant list, and [thread] the thread id and caller id registers.
  */
-internal class QuietRing(val index: Int, val flag: Int, val skip: Int, val chat: Int, val thread: Int)
+internal class QuietRing(val index: Int, val flag: Int, val skip: Int, val chat: Int, val participants: Int, val thread: Int)
+
+private class QuietChatLookup(val participants: Int, val thread: Int)
 
 /**
  * The register of the thread id when this is the decision's chat lookup: a static range call that takes the thread
  * key, the engine, the participants, then the thread id as a string and the caller id parsed from the call, and a
  * flag. Null for anything else.
  */
-private fun Instruction.chatLookup(): Int? {
+private fun Instruction.chatLookup(): QuietChatLookup? {
     if (opcode != Opcode.INVOKE_STATIC_RANGE) return null
     val target = (this as ReferenceInstruction).reference as? MethodReference ?: return null
     val types = target.parameterTypes.map { it.toString() }
     if (target.returnType != "V" || types.size != 6 || types[0] != THREAD_KEY || types[2] != IMMUTABLE_LIST ||
         types[3] != "Ljava/lang/String;" || types[4] != "J" || types[5] != "Z") return null
-    return (this as RegisterRangeInstruction).startRegister + 3
+    val start = (this as RegisterRangeInstruction).startRegister
+    return QuietChatLookup(start + 2, start + 3)
 }
 
 /**
@@ -158,7 +161,8 @@ internal fun Method.quietRing(): QuietRing? {
     val chat = code.indices.filter { code[it].chatLookup() != null }.singleOrNull() ?: return null
     val targets = jumpTargets()
     if (branch + 1 in targets || chat > branch || chat in targets) return null
-    return QuietRing(branch + 1, flag, code.branchTarget(branch), chat, code[chat].chatLookup()!!)
+    val lookup = code[chat].chatLookup()!!
+    return QuietRing(branch + 1, flag, code.branchTarget(branch), chat, lookup.participants, lookup.thread)
 }
 
 /** The app's only method that logs both "Maybe start ringing" and ringtone_disabled, when it has that branch. */
@@ -186,8 +190,8 @@ internal fun MutableMethod.validateQuietCallRing() {
  * While the switch is on the decision takes Messenger's own ringtone-off path, the one Do Not Disturb and a silenced
  * call use: no ringtone and no vibration, and ring_alert_suppressed logs ringtone_disabled as true. On that path the
  * flag was false, so with the switch off the guard writes false back and Messenger's code runs unchanged. Off, Pause
- * and safe mode leave it false. Earlier, the chat lookup's thread id and caller id go to the extension first, so Only
- * chosen chats can tell whose call it is.
+ * and safe mode leave it false. Earlier, the call lookup's participant list, thread id and caller id go to the extension
+ * first: QuietCalls keeps its chat key and Individual contact ringtones can reject a group or unknown caller.
  */
 internal fun MutableMethod.injectQuietCallRing() {
     if (quietCallHooked(QUIET_CALLS_DECISION)) return
@@ -197,7 +201,7 @@ internal fun MutableMethod.injectQuietCallRing() {
         move-result v${ring.flag}
         if-nez v${ring.flag}, :quiet_call
     """.trimIndent(), ExternalLabel("quiet_call", getInstruction(ring.skip)))
-    addInstructions(ring.chat, "invoke-static/range {v${ring.thread} .. v${ring.thread + 2}}, $QUIET_CALL_CHAT_CALL")
+    addInstructions(ring.chat, "invoke-static/range {v${ring.participants} .. v${ring.thread + 2}}, $QUIET_CALL_CHAT_CALL")
 }
 
 private fun Method.callsStartForeground() = implementation?.instructions?.any { instruction ->

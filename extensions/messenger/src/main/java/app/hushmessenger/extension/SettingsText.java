@@ -26,7 +26,7 @@ final class SettingsText {
 
     /** The languages the settings can be picked into, each tag with its name in its own language. */
     static final String[][] LANGUAGES = {
-        {"en", "English"}, {"bg", "Български"}, {"es", "Español"}, {"it", "Italiano"}, {"ru", "Русский"},
+        {"en", "English"}, {"bg", "Български"}, {"es", "Español"}, {"it", "Italiano"}, {"pl", "Polski"}, {"ru", "Русский"},
         {"th", "ไทย"}, {"tr", "Türkçe"}, {"vi", "Tiếng Việt"}, {"zh-TW", "繁體中文"}};
 
     /** The picked language, or null to follow Messenger's. A tag no longer offered counts as no pick. */
@@ -570,6 +570,28 @@ final class SettingsText {
         ENGLISH.put("quiet_calls_chosen", "Only chosen chats");
         ENGLISH.put("quiet_calls_chosen_help", "Calls from the chats you turn on below come in quietly. Every other call rings as usual.");
         ENGLISH.put("quiet_calls_recent_empty", "Chats that call you show up here, newest first.");
+        ENGLISH.put("individual_ringtones_help", "One-to-one callers show up after a call while this setting is on. Choose an Android ringtone or an MP3, OGG or WAV file up to %1$d MB. Android keeps a separate call notification channel for each assigned ringtone. Group calls and calls without one clear caller keep Messenger's original sound.");
+        ENGLISH.put("individual_ringtones_empty", "Recognized one-to-one callers will show up here after a call.");
+        ENGLISH.put("individual_ringtones_assigned", "Individual ringtone");
+        ENGLISH.put("individual_ringtones_messenger", "Messenger's sound");
+        ENGLISH.put("individual_ringtones_choose", "Choose");
+        ENGLISH.put("individual_ringtones_preview", "Preview");
+        ENGLISH.put("individual_ringtones_reset", "Use Messenger's sound");
+        ENGLISH.put("individual_ringtones_system", "Android ringtone");
+        ENGLISH.put("individual_ringtones_file", "Audio file (MP3, OGG or WAV)");
+        ENGLISH.put("individual_ringtones_choose_title", "Choose a ringtone");
+        ENGLISH.put("individual_ringtones_picker_failed", "Couldn't open the ringtone picker.");
+        ENGLISH.put("individual_ringtones_permission_denied", "Allow storage access to copy an audio file on Android 9.");
+        ENGLISH.put("individual_ringtones_saved", "Ringtone saved.");
+        ENGLISH.put("individual_ringtones_not_saved", "Couldn't save that ringtone.");
+        ENGLISH.put("individual_ringtones_too_large", "Audio files can be up to %1$d MB.");
+        ENGLISH.put("individual_ringtones_invalid_audio", "That file isn't a playable MP3, OGG or WAV.");
+        ENGLISH.put("individual_ringtones_unreadable", "Couldn't open or play that audio file.");
+        ENGLISH.put("individual_ringtones_preview_title", "Preview this ringtone?");
+        ENGLISH.put("individual_ringtones_preview_help", "The sound plays for up to 20 seconds. Save it to use it for this caller, or cancel to discard the copy.");
+        ENGLISH.put("individual_ringtones_save", "Save ringtone");
+        ENGLISH.put("individual_ringtones_cancel", "Cancel");
+        ENGLISH.put("individual_ringtones_reset_done", "Messenger's original sound will be used again.");
         ENGLISH.put("quiet_mode_daily", "Every night");
         ENGLISH.put("quiet_mode_daily_help", "Quiet between the two times below, every night, with or without a break running.");
         ENGLISH.put("quiet_mode_break", "Take a break");

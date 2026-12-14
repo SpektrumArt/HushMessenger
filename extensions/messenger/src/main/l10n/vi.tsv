@@ -1224,3 +1224,27 @@ ios_bars.title	Thanh chat trong mờ
 ios_bars.description	Thanh trên cùng của đoạn chat và hộp tin nhắn trở nên trong mờ, tin nhắn chạy bên dưới và hiện lên mờ qua thanh, giống các thanh trên iPhone. Cần Android 12 hoặc mới hơn.
 refresh_rate.title	Tần số quét màn hình
 refresh_rate.description	Yêu cầu màn hình dùng tần số quét bạn chọn bên dưới mỗi khi một màn hình của Messenger mở ra, chẳng hạn 60 Hz để tiết kiệm pin hoặc mức nhanh nhất màn hình làm được để cuộn mượt hơn. Điện thoại vẫn có thể bỏ qua yêu cầu này, ví dụ khi ở chế độ tiết kiệm pin hoặc khi cài đặt độ mượt chuyển động của máy giới hạn tần số.
+individual_contact_ringtones.title	Nhạc chuông riêng cho từng người
+individual_contact_ringtones.description	Đặt nhạc chuông riêng cho những người gọi riêng lẻ gần đây bằng nhạc chuông Android hoặc tệp MP3, OGG hay WAV. Cuộc gọi nhóm và cuộc gọi không xác định rõ người gọi vẫn dùng âm thanh của Messenger. Đặt lại một người để dùng lại âm thanh của Messenger.
+individual_ringtones_help	Những người gọi riêng lẻ được nhận diện sẽ xuất hiện ở đây sau cuộc gọi khi bật cài đặt này. Chọn nhạc chuông Android hoặc tệp MP3, OGG hay WAV tối đa %1$d MB. Android dùng một kênh thông báo cuộc gọi riêng cho mỗi nhạc chuông được gán. Cuộc gọi nhóm và cuộc gọi không xác định rõ người gọi vẫn dùng âm thanh gốc của Messenger.
+individual_ringtones_empty	Những người gọi riêng lẻ được nhận diện sẽ xuất hiện ở đây sau cuộc gọi.
+individual_ringtones_assigned	Nhạc chuông riêng
+individual_ringtones_messenger	Âm thanh của Messenger
+individual_ringtones_choose	Chọn
+individual_ringtones_preview	Nghe thử
+individual_ringtones_reset	Dùng âm thanh của Messenger
+individual_ringtones_system	Nhạc chuông Android
+individual_ringtones_file	Tệp âm thanh (MP3, OGG hoặc WAV)
+individual_ringtones_choose_title	Chọn nhạc chuông
+individual_ringtones_picker_failed	Không thể mở trình chọn nhạc chuông.
+individual_ringtones_permission_denied	Cho phép truy cập bộ nhớ để sao chép tệp âm thanh trên Android 9.
+individual_ringtones_saved	Đã lưu nhạc chuông.
+individual_ringtones_not_saved	Không thể lưu nhạc chuông đó.
+individual_ringtones_too_large	Tệp âm thanh có thể có dung lượng tối đa %1$d MB.
+individual_ringtones_invalid_audio	Đây không phải tệp MP3, OGG hoặc WAV có thể phát.
+individual_ringtones_unreadable	Không thể mở hoặc phát tệp âm thanh này.
+individual_ringtones_preview_title	Nghe thử nhạc chuông này?
+individual_ringtones_preview_help	Âm thanh phát tối đa 20 giây. Lưu để dùng cho người này hoặc hủy để xóa bản sao.
+individual_ringtones_save	Lưu nhạc chuông
+individual_ringtones_cancel	Hủy
+individual_ringtones_reset_done	Sẽ dùng lại âm thanh gốc của Messenger.

@@ -1224,3 +1224,27 @@ ios_bars.title	Barre della chat traslucide
 ios_bars.description	La barra in alto della chat e la casella del messaggio diventano trasparenti, con i messaggi che scorrono sotto e si vedono sfocati, come fanno le barre su iPhone. Serve Android 12 o versioni successive.
 refresh_rate.title	Frequenza di aggiornamento dello schermo
 refresh_rate.description	Chiede allo schermo la frequenza di aggiornamento che scegli qui sotto ogni volta che si apre una schermata di Messenger, come 60 Hz per risparmiare batteria o la più alta che lo schermo supporta per uno scorrimento più fluido. Il telefono può comunque ignorarla, per esempio in modalità risparmio energetico o quando la sua impostazione di fluidità del movimento limita la frequenza.
+individual_contact_ringtones.title	Suonerie per ogni contatto
+individual_contact_ringtones.description	Assegna una suoneria alle chiamate recenti tra due persone, scegliendola da Android o da un file MP3, OGG o WAV. Le chiamate di gruppo e quelle senza un chiamante identificato mantengono il suono di Messenger. Reimposta un contatto per tornare al suono di Messenger.
+individual_ringtones_help	I chiamanti riconosciuti nelle conversazioni tra due persone compaiono qui dopo una chiamata mentre questa impostazione è attiva. Scegli una suoneria Android o un file MP3, OGG o WAV fino a %1$d MB. Android usa un canale di notifica delle chiamate distinto per ogni suoneria assegnata. Le chiamate di gruppo e quelle senza un chiamante identificato mantengono il suono originale di Messenger.
+individual_ringtones_empty	I chiamanti riconosciuti nelle conversazioni tra due persone compariranno qui dopo una chiamata.
+individual_ringtones_assigned	Suoneria personalizzata
+individual_ringtones_messenger	Suono di Messenger
+individual_ringtones_choose	Scegli
+individual_ringtones_preview	Ascolta
+individual_ringtones_reset	Usa il suono di Messenger
+individual_ringtones_system	Suoneria Android
+individual_ringtones_file	File audio (MP3, OGG o WAV)
+individual_ringtones_choose_title	Scegli una suoneria
+individual_ringtones_picker_failed	Impossibile aprire il selettore di suonerie.
+individual_ringtones_permission_denied	Consenti l’accesso allo spazio di archiviazione per copiare un file audio su Android 9.
+individual_ringtones_saved	Suoneria salvata.
+individual_ringtones_not_saved	Impossibile salvare la suoneria.
+individual_ringtones_too_large	I file audio possono avere una dimensione massima di %1$d MB.
+individual_ringtones_invalid_audio	Il file non è un MP3, OGG o WAV riproducibile.
+individual_ringtones_unreadable	Impossibile aprire o riprodurre il file audio.
+individual_ringtones_preview_title	Vuoi ascoltare questa suoneria?
+individual_ringtones_preview_help	Il suono viene riprodotto per un massimo di 20 secondi. Salvalo per usarlo con questo contatto oppure annulla per eliminare la copia.
+individual_ringtones_save	Salva suoneria
+individual_ringtones_cancel	Annulla
+individual_ringtones_reset_done	Verrà usato di nuovo il suono originale di Messenger.

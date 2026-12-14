@@ -27,7 +27,7 @@ internal const val SYNTHETIC_CALL_POSTER = "$RTC_NOTIFICATION_SERVICE->A00(Landr
 private const val ON_START = "$RTC_NOTIFICATION_SERVICE->onStartCommand(Landroid/content/Intent;II)I"
 private const val START_FOREGROUND = "$RTC_NOTIFICATION_SERVICE->startForeground(ILandroid/app/Notification;)V"
 private const val ENTRY = "LX/A4J;->A12(Ljava/lang/Object;Z)LX/0Bi;"
-/** The call's chat lookup, with the thread id at v6 and the caller id at v7 and v8. */
+/** The call's chat lookup, with participants at v5, thread id at v6 and caller id at v7 and v8. */
 private const val LOOKUP = "invoke-static/range {v3 .. v9}, $DECIDER->A0C(Lcom/facebook/messaging/model/threadkey/ThreadKey;" +
     "${DECIDER}Lcom/google/common/collect/ImmutableList;Ljava/lang/String;JZ)V"
 private val STATIC = AccessFlags.PUBLIC.value or AccessFlags.STATIC.value
@@ -223,9 +223,9 @@ class QuietCallsTest {
         val before = method.code()
         injectControl(QUIET_CALLS, mapOf(QUIET_CALL_RING to listOf(method)))
         val code = method.code()
-        // The lookup's thread id and caller id go to the extension first, and the lookup runs as it was.
+        // The lookup's participants, thread id and caller id go to the extension first, and the lookup runs as it was.
         assertEquals(QUIET_CALL_CHAT_CALL, (code[0] as ReferenceInstruction).reference.toString())
-        assertEquals(listOf(6, 3), (code[0] as RegisterRangeInstruction).let { listOf(it.startRegister, it.registerCount) })
+        assertEquals(listOf(5, 4), (code[0] as RegisterRangeInstruction).let { listOf(it.startRegister, it.registerCount) })
         // Both flags are read and the ringtone-off branch runs first, as in stock.
         assertEquals(before.take(4), code.subList(1, 5))
         assertEquals(12, code.branchTarget(4))
@@ -365,7 +365,7 @@ class QuietCallsTest {
             decider.injectQuietCallRing()
             val after = decider.code()
             assertEquals(QUIET_CALL_CHAT_CALL, (after[ring.chat] as ReferenceInstruction).reference.toString(), code)
-            assertEquals(listOf(ring.thread, 3), (after[ring.chat] as RegisterRangeInstruction).let { listOf(it.startRegister, it.registerCount) }, code)
+            assertEquals(listOf(ring.participants, 4), (after[ring.chat] as RegisterRangeInstruction).let { listOf(it.startRegister, it.registerCount) }, code)
             val guard = ring.index + 1
             assertEquals("$SETTINGS->quietIncomingCalls()Z", (after[guard] as ReferenceInstruction).reference.toString(), code)
             assertEquals(ring.flag, (after[guard + 1] as OneRegisterInstruction).registerA, code)

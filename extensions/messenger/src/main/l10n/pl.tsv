@@ -1,0 +1,193 @@
+# Polish text for the settings screen.
+# One id, a tab, then its text on each line. The build writes this file into SettingsTextPl.java.
+controls	Sterowanie
+app	Aplikacja
+inbox	Skrzynka odbiorcza
+chat_menu	Menu czatu
+navigation	Nawigacja
+tab_bar	Pasek kart
+stickers	Naklejki
+conversations	Rozmowy
+notifications	Powiadomienia
+calls	Połączenia
+photos_videos	Zdjęcia i filmy
+links_bubbles	Linki i dymki
+privacy	Prywatność
+tracking	Śledzenie
+theme	Wygląd
+settings	Ustawienia HushMessenger
+preview_title	Podgląd interfejsu HushMessenger
+preview_notice	Podgląd interfejsu. Te opcje nie zmieniają Messengera.
+open	Otwórz
+open_messenger	Otwórz Messengera
+back	Wstecz
+page_up	Strona w górę
+page_down	Strona w dół
+search_settings	Szukaj w ustawieniach
+show_as_list	Pokaż wszystkie ustawienia na liście
+show_by_category	Pokaż ustawienia według kategorii
+quick_access	Szybki dostęp
+hide_drawer_icon	Ukryj ikonę na liście aplikacji
+settings_in_recents	Zostaw ustawienia na ekranie ostatnich aplikacji
+hide_menu_row	Ukryj wiersz Menu
+people.title	Ukryj osoby, które możesz znać
+friend_requests.title	Ukryj karty zaproszeń do znajomych
+community_inbox.title	Ukryj czaty dołączonych społeczności
+growth.title	Ukryj zachęty do rozwoju
+inbox_promotions.title	Ukryj reklamy w skrzynce odbiorczej
+stories.title	Ukryj relacje i notatki
+story_create_tile.title	Ukryj kafelek „Utwórz relację”
+subtabs.title	Ukryj karty skrzynki odbiorczej
+inbox_typing.title	Pokazuj pisanie na liście czatów
+inbox_search_bar.title	Zachowaj pasek wyszukiwania
+search_suggested.title	Ukryj polecane osoby w wyszukiwarce
+search_reels.title	Ukryj ostatnio oglądane rolki w wyszukiwarce
+search_strangers.title	Ukryj nieznajome osoby w wyszukiwarce
+confirm_strangers.title	Pytaj przed wysłaniem wiadomości do nieznajomych
+longer_notes.title	Pisz dłuższe notatki
+chat_preview.title	Podgląd czatu po przytrzymaniu
+chat_preview_size.title	Większy podgląd czatu
+chat_preview_taps.title	Pozostaw stuknięcia w podglądzie czatu
+mark_read_action.title	Ukryj opcję „Oznacz jako przeczytane”
+pinned_chats.title	Przypinaj więcej czatów
+hidden_chats.title	Ukrywaj wybrane czaty
+special_contacts.title	Wyróżnione kontakty
+scheduled_messages.title	Zaplanowane wiadomości
+chat_menu_items.title	Ukryj pozycje menu czatu
+profile_menu_items.title	Ukryj pozycje menu profilu
+remove_contact.title	Pokaż opcję „Usuń kontakt”
+hide_customize.title	Ukryj opcję „Dostosuj”
+select_all_chats.title	Zaznacz wszystkie czaty
+unsend_more.title	Cofaj wysyłanie wielu wiadomości
+facebook.title	Ukryj skróty Facebooka
+meta_ai.title	Ukryj Meta AI
+ai_chat_block.title	Blokuj czaty z Meta AI
+moments.title	Ukryj Chwile czatu
+reels_badge.title	Ukryj plakietkę Rolek
+chat_animation.title	Przesuwaj czaty przy otwieraniu i zamykaniu
+story_hold.title	Zatrzymuj relację na ostatnim ekranie
+tab_people.title	Ukryj kartę Osoby
+tab_people_show.title	Pokaż kartę Osoby
+tab_settings_show.title	Pokaż kartę ustawień
+tab_instants_show.title	Pokaż kartę Chwile
+instants_button.title	Ukryj przycisk Chwile
+tab_menu_show.title	Pokaż kartę Menu
+tab_badges.title	Ukryj plakietki na kartach
+hide_tab_labels.title	Ukryj nazwy kart
+tab_icons.title	Użyj własnych ikon kart
+tab_notifications.title	Ukryj kartę Powiadomienia
+tab_stories.title	Ukryj kartę Relacje
+tab_bar_scroll_away.title	Ukrywaj pasek kart podczas przewijania
+floating_tab_bar.title	Pływający pasek kart
+see_through_tab_bar.title	Przezroczysty pasek kart
+tab_swipe.title	Przełączaj karty przesunięciem
+ai_stickers.title	Ukryj narzędzia naklejek AI
+avatar_stickers.title	Ukryj naklejki awatara
+emoji_drawer.title	Przywróć stary panel emoji
+emoji_search.title	Zachowaj wyszukiwanie emoji
+chat_promotions.title	Ukryj promocje na czacie
+ad_context_banner.title	Ukryj banery reklamowe w czatach firmowych
+suggested_replies.title	Ukryj sugerowane odpowiedzi firm
+business_suggestions.title	Ukryj sugestie pisania firm
+event_prompts.title	Ukryj propozycje wydarzeń
+hide_add_friend.title	Ukryj opcję „Dodaj znajomego”
+typing.title	Ukryj wskaźnik pisania
+disappearing_swipe.title	Ignoruj gest włączający znikające wiadomości
+message_actions.title	Dostosuj działania na wiadomościach
+auto_reply.title	Automatyczna odpowiedź
+text_style.title	Pogrubienie i kursywa
+local_chat_search.title	Szukaj w zapisanych wiadomościach
+chat_jump.title	Przejdź do pierwszej wiadomości lub daty
+pinned_bar.title	Pokaż przypięte wiadomości
+chat_bar_plus.title	Przyciski paska czatu w menu „+”
+quiet_mode.title	Tryb cichy
+restricted_notify.title	Powiadamiaj o ograniczonych czatach
+open_chat_sound.title	Dźwięk przy otwieraniu czatu
+own_chat_sounds.title	Własne dźwięki czatów
+car_messages.title	Wiadomości w Android Auto
+quiet_calls.title	Wyciszaj połączenia przychodzące
+individual_contact_ringtones.description	Osoby rozpoznane podczas połączeń jeden na jeden pojawią się tutaj po zakończeniu rozmowy. Wybierz dzwonek Androida albo plik MP3, OGG lub WAV o rozmiarze do %1$d MB. Android tworzy osobny kanał powiadomień o połączeniach dla każdego przypisanego dzwonka. Połączenia grupowe i połączenia bez jednoznacznie rozpoznanego rozmówcy zachowują oryginalny dźwięk Messengera.
+individual_contact_ringtones.title	Osobne dzwonki dla kontaktów
+individual_ringtones_help	Rozpoznani rozmówcy indywidualni pojawią się tutaj po połączeniu, gdy ta opcja jest włączona. Wybierz dzwonek Androida albo plik MP3, OGG lub WAV o rozmiarze do %1$d MB. Android przechowuje osobny kanał powiadomień o połączeniach dla każdego przypisanego dzwonka. Połączenia grupowe i połączenia bez jednoznacznie rozpoznanego rozmówcy zachowują oryginalny dźwięk Messengera.
+individual_ringtones_empty	Rozpoznani rozmówcy indywidualni pojawią się tutaj po połączeniu.
+individual_ringtones_assigned	Przypisany dzwonek
+individual_ringtones_messenger	Dźwięk Messengera
+individual_ringtones_choose	Wybierz
+individual_ringtones_preview	Podgląd
+individual_ringtones_reset	Użyj dźwięku Messengera
+individual_ringtones_system	Dzwonek Androida
+individual_ringtones_file	Plik audio (MP3, OGG lub WAV)
+individual_ringtones_choose_title	Wybierz dzwonek
+individual_ringtones_picker_failed	Nie udało się otworzyć wyboru dzwonka.
+individual_ringtones_permission_denied	Zezwól na dostęp do pamięci, aby skopiować plik audio w systemie Android 9.
+individual_ringtones_saved	Zapisano dzwonek.
+individual_ringtones_not_saved	Nie udało się zapisać dzwonka.
+individual_ringtones_too_large	Pliki audio mogą mieć maksymalnie %1$d MB.
+individual_ringtones_invalid_audio	Ten plik nie jest odtwarzalnym plikiem MP3, OGG ani WAV.
+individual_ringtones_unreadable	Nie udało się otworzyć ani odtworzyć tego pliku audio.
+individual_ringtones_preview_title	Odsłuchać dzwonek?
+individual_ringtones_preview_help	Dźwięk będzie odtwarzany przez maksymalnie 20 sekund. Zapisz go, aby przypisać go temu rozmówcy, albo anuluj, aby odrzucić kopię.
+individual_ringtones_save	Zapisz dzwonek
+individual_ringtones_cancel	Anuluj
+individual_ringtones_reset_done	Ponownie będzie używany oryginalny dźwięk Messengera.
+settings_language	Język ustawień
+settings_language_follow	Taki sam jak w Messengerze
+settings_language_help	Język używany w tych ustawieniach i komunikatach HushMessenger. Język Messengera pozostaje bez zmian.
+call_recording.title	Nagrywaj połączenia
+call_captions.title	Napisy na żywo podczas połączeń
+hide_call_buttons.title	Ukryj przyciski połączeń
+call_confirm.title	Pytaj przed połączeniem
+hide_call_games.title	Ukryj gry podczas połączeń
+original_photo.title	Wysyłaj zdjęcia w oryginalnej jakości
+original_video.title	Wysyłaj filmy bez ponownego kodowania
+xhe_audio.title	Napraw wysyłanie filmów, które się nie wysyłają
+media_caption.title	Dodawaj tekst nad zdjęciem
+recent_media.title	Ukryj kartę ostatnich zdjęć
+save_voice.title	Zapisuj odsłuchane wiadomości głosowe
+save_voice_menu.title	Przycisk zapisu wiadomości głosowych
+share_story.title	Ukryj „Twoją relację” podczas udostępniania
+system_camera.title	Używaj aparatu telefonu
+external_gallery.title	Otwieraj aplikację galerii
+gallery_to_chat.title	Dodawaj zdjęcia z galerii do czatu
+paste_photo.title	Wklejaj zdjęcia do czatu
+instant_gallery.title	Wysyłaj Chwile z galerii
+view_once_anywhere.title	Udostępniaj multimedia do jednorazowego wyświetlenia w każdym czacie
+save_stories.title	Zapisuj wszystkie relacje
+external_browser.title	Otwieraj linki w zewnętrznej przeglądarce
+link_player.title	Odtwarzaj filmy z linków na czacie
+bubbles.title	Zezwalaj na dymki czatu
+analytics_uploads.title	Zablokuj wysyłanie danych analitycznych
+attribution_uploads.title	Zablokuj wysyłanie danych o skuteczności reklam
+ad_events.title	Zablokuj rejestrowanie skrzynki i linków reklamowych
+dwell_tracking.title	Zablokuj rejestrowanie czasu uwagi
+mqtt_telemetry.title	Zablokuj rejestrowanie połączeń na żywo
+nearby_scans.title	Zablokuj skanowanie pobliskich urządzeń
+phone_id_sync.title	Zablokuj udostępnianie listy aplikacji i identyfikatora urządzenia
+message_log.title	Zapisuj historię wiadomości
+allow_screenshot.title	Zezwalaj na zrzuty ekranu
+secure_chat.title	Blokuj zrzuty ekranu na czacie
+appear_offline.title	Wyświetlaj status offline
+hide_read_receipts.title	Ukryj potwierdzenia odczytu
+mark_read_button.title	Przycisk „Oznacz jako przeczytane”
+read_chats_locally.title	Oznaczaj czaty jako przeczytane tylko na tym telefonie
+mark_read_locally.title	Pozostaw oznaczenie odczytu tylko na tym telefonie
+keep_unsent.title	Zachowuj niewysłane wiadomości
+hidden_words.title	Ukrywaj wiadomości zawierające wybrane słowa
+anonymous_stories.title	Przeglądaj relacje anonimowo
+blocked_list_pictures.title	Ukryj zdjęcia na liście zablokowanych osób
+passkey_login.title	Pomiń logowanie kluczem dostępu
+recovery_code_row.title	Pokaż opcję kodu 40-znakowego
+secure_storage_rows.title	Pokaż opcje wyłączenia i usunięcia bezpiecznego miejsca
+material_you.title	Motyw Material You
+avatar_shape.title	Kwadratowe zdjęcia profilowe
+thin_story_rings.title	Cieńsze obramowania relacji
+story_row_size.title	Mniejszy pasek relacji
+home_header.title	Własny nagłówek ekranu głównego
+hide_new_message.title	Ukryj przycisk nowej wiadomości
+custom_font.title	Używaj własnej czcionki
+use_system_emoji.title	Używaj emoji systemowych
+menu_blur.title	Rozmywaj tło menu
+invisible_buttons.title	Niewidoczne przyciski
+ios_bars.title	Półprzezroczyste paski czatu
+refresh_rate.title	Częstotliwość odświeżania ekranu
+landscape.title	Zezwalaj na orientację poziomą

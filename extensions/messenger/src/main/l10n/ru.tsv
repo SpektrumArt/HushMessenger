@@ -1224,3 +1224,27 @@ ios_bars.title	Полупрозрачные панели чата
 ios_bars.description	Верхняя панель чата и поле сообщения становятся прозрачными, а сообщения прокручиваются под ними и размыто просвечивают, как панели на iPhone. Нужен Android 12 или новее.
 refresh_rate.title	Частота обновления экрана
 refresh_rate.description	Запрашивает у экрана выбранную ниже частоту обновления каждый раз, когда открывается экран Messenger, например 60 Гц для экономии батареи или самую высокую, которую поддерживает экран, для более плавной прокрутки. Телефон всё равно может её переопределить, например в режиме энергосбережения или когда его собственная настройка плавности движений ограничивает частоту.
+individual_contact_ringtones.title	Мелодии для отдельных контактов
+individual_contact_ringtones.description	Назначает собственную мелодию недавним звонкам от одного собеседника: выберите мелодию Android или файл MP3, OGG либо WAV. Для групповых звонков и звонков без однозначно определённого собеседника останется звук Messenger. Сбросьте мелодию контакта, чтобы вернуть звук Messenger.
+individual_ringtones_help	Распознанные собеседники из личных звонков появляются здесь после звонка, пока настройка включена. Выберите мелодию Android или файл MP3, OGG либо WAV размером до %1$d МБ. Для каждой назначенной мелодии Android использует отдельный канал уведомлений о звонках. Для групповых звонков и звонков без однозначно определённого собеседника останется исходный звук Messenger.
+individual_ringtones_empty	Распознанные собеседники из личных звонков появятся здесь после звонка.
+individual_ringtones_assigned	Своя мелодия
+individual_ringtones_messenger	Звук Messenger
+individual_ringtones_choose	Выбрать
+individual_ringtones_preview	Прослушать
+individual_ringtones_reset	Использовать звук Messenger
+individual_ringtones_system	Мелодия Android
+individual_ringtones_file	Аудиофайл (MP3, OGG или WAV)
+individual_ringtones_choose_title	Выберите мелодию
+individual_ringtones_picker_failed	Не удалось открыть список мелодий.
+individual_ringtones_permission_denied	Разрешите доступ к хранилищу, чтобы скопировать аудиофайл на Android 9.
+individual_ringtones_saved	Мелодия сохранена.
+individual_ringtones_not_saved	Не удалось сохранить мелодию.
+individual_ringtones_too_large	Размер аудиофайла не должен превышать %1$d МБ.
+individual_ringtones_invalid_audio	Это не воспроизводимый файл MP3, OGG или WAV.
+individual_ringtones_unreadable	Не удалось открыть или воспроизвести аудиофайл.
+individual_ringtones_preview_title	Прослушать эту мелодию?
+individual_ringtones_preview_help	Мелодия звучит не дольше 20 секунд. Сохраните её для этого контакта или отмените, чтобы удалить копию.
+individual_ringtones_save	Сохранить мелодию
+individual_ringtones_cancel	Отмена
+individual_ringtones_reset_done	Снова будет использоваться исходный звук Messenger.

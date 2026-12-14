@@ -30,6 +30,8 @@ final class SettingsTranslations {
         add("tr", SettingsTextTr.TEXT);
         // Spanish is close enough everywhere that one table covers es-ES, es-MX, es-AR and any other region.
         add("es", SettingsTextEs.TEXT);
+        // Polish is written the same everywhere, so one table covers pl-PL and any other region.
+        add("pl", SettingsTextPl.TEXT);
         // Bulgarian is written the same everywhere, so one table covers bg-BG and any other region.
         add("bg", SettingsTextBg.TEXT);
         // Italian is written the same everywhere, so one table covers it-IT, it-CH and any other region.

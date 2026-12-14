@@ -1224,3 +1224,27 @@ ios_bars.title	แถบแชทแบบโปร่งแสง
 ios_bars.description	แถบด้านบนของแชทและกล่องข้อความจะกลายเป็นโปร่งแสง ข้อความเลื่อนอยู่ใต้แถบและเห็นเบลอ ๆ ผ่านแถบ เหมือนแถบบน iPhone ต้องใช้ Android 12 หรือใหม่กว่า
 refresh_rate.title	อัตรารีเฟรชหน้าจอ
 refresh_rate.description	ขอให้หน้าจอใช้อัตรารีเฟรชที่คุณเลือกด้านล่างทุกครั้งที่หน้าจอของ Messenger เปิดขึ้น เช่น 60 Hz เพื่อประหยัดแบตเตอรี่ หรืออัตราสูงสุดที่หน้าจอทำได้เพื่อให้เลื่อนได้ลื่นขึ้น โทรศัพท์อาจยังไม่ทำตาม เช่น ในโหมดประหยัดพลังงาน หรือเมื่อการตั้งค่าความลื่นไหลของภาพเคลื่อนไหวในโทรศัพท์จำกัดอัตราไว้
+individual_contact_ringtones.title	เสียงเรียกเข้าแยกตามรายชื่อ
+individual_contact_ringtones.description	กำหนดเสียงเรียกเข้าให้ผู้โทรแบบตัวต่อตัวที่โทรล่าสุด โดยเลือกเสียงของ Android หรือไฟล์ MP3, OGG หรือ WAV การโทรแบบกลุ่มและสายที่ระบุผู้โทรได้ไม่ชัดเจนจะยังใช้เสียงของ Messenger รีเซ็ตรายชื่อเพื่อกลับไปใช้เสียงของ Messenger
+individual_ringtones_help	ผู้โทรแบบตัวต่อตัวที่ระบบรู้จักจะแสดงที่นี่หลังจากโทรเข้า ขณะที่เปิดการตั้งค่านี้ เลือกเสียงเรียกเข้าของ Android หรือไฟล์ MP3, OGG หรือ WAV ขนาดไม่เกิน %1$d MB Android ใช้ช่องแจ้งเตือนการโทรแยกกันสำหรับเสียงแต่ละรายการ การโทรแบบกลุ่มและสายที่ระบุผู้โทรได้ไม่ชัดเจนจะยังใช้เสียงเดิมของ Messenger
+individual_ringtones_empty	ผู้โทรแบบตัวต่อตัวที่ระบบรู้จักจะแสดงที่นี่หลังจากโทรเข้า
+individual_ringtones_assigned	เสียงเรียกเข้าเฉพาะรายชื่อ
+individual_ringtones_messenger	เสียงของ Messenger
+individual_ringtones_choose	เลือก
+individual_ringtones_preview	ฟังตัวอย่าง
+individual_ringtones_reset	ใช้เสียงของ Messenger
+individual_ringtones_system	เสียงเรียกเข้าของ Android
+individual_ringtones_file	ไฟล์เสียง (MP3, OGG หรือ WAV)
+individual_ringtones_choose_title	เลือกเสียงเรียกเข้า
+individual_ringtones_picker_failed	เปิดตัวเลือกเสียงเรียกเข้าไม่ได้
+individual_ringtones_permission_denied	อนุญาตให้เข้าถึงพื้นที่เก็บข้อมูลเพื่อคัดลอกไฟล์เสียงบน Android 9
+individual_ringtones_saved	บันทึกเสียงเรียกเข้าแล้ว
+individual_ringtones_not_saved	บันทึกเสียงเรียกเข้าไม่ได้
+individual_ringtones_too_large	ไฟล์เสียงมีขนาดได้ไม่เกิน %1$d MB
+individual_ringtones_invalid_audio	ไฟล์นี้ไม่ใช่ MP3, OGG หรือ WAV ที่เล่นได้
+individual_ringtones_unreadable	เปิดหรือเล่นไฟล์เสียงนี้ไม่ได้
+individual_ringtones_preview_title	ฟังตัวอย่างเสียงเรียกเข้านี้ไหม
+individual_ringtones_preview_help	เสียงจะเล่นไม่เกิน 20 วินาที บันทึกเพื่อใช้กับรายชื่อนี้ หรือยกเลิกเพื่อลบสำเนา
+individual_ringtones_save	บันทึกเสียงเรียกเข้า
+individual_ringtones_cancel	ยกเลิก
+individual_ringtones_reset_done	จะกลับไปใช้เสียงเดิมของ Messenger
