@@ -1,7 +1,7 @@
 ![HushMessenger. Keep the conversation. Cut the friction.](assets/readme-hero.png)
 
 <p align="center">
-  <a href="https://github.com/SysAdminDoc/HushMessenger/releases/tag/v0.33.0"><img src="https://img.shields.io/badge/version-0.33.0-0084FF" alt="Version 0.33.0"></a>
+  <a href="https://github.com/SpektrumArt/HushMessenger"><img src="https://img.shields.io/badge/version-0.33.1-0084FF" alt="Version 0.33.1"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-blue" alt="License GPL-3.0"></a>
   <img src="https://img.shields.io/badge/platform-Android%209%2B%20arm64%20%7C%20armv7-3DDC84" alt="Platform Android 9 or newer, arm64 and armv7">
   <img src="https://img.shields.io/badge/Messenger-590.0.0.61.199-0084FF" alt="Messenger 590.0.0.61.199">
@@ -21,21 +21,21 @@
 
 HushMessenger is a set of [Morphe](https://morphe.software) patches for Facebook Messenger. You bring the Messenger APK, Morphe patches it on your phone, and you get a Messenger with a settings screen full of switches that stock Messenger doesn't have. Hide the ads, the suggested people, the stories row and Meta AI. Stop sending read receipts and typing indicators. Watch stories without showing up in the viewer list. Keep a log of messages so an unsend can't take them back. Send photos at their real quality, use your own font, let Material You color the app, and more.
 
-Every switch starts off, so a freshly patched Messenger behaves like stock until you turn something on. The current release has 146 patches. What changed in each version is in the [changelog](CHANGELOG.md).
+Every switch starts off, so a freshly patched Messenger behaves like stock until you turn something on. This fork's test source has 147 patches. What changed in each version is in the [changelog](CHANGELOG.md).
 
-**[Add HushMessenger to Morphe Manager](https://morphe.software/add-source?github=SysAdminDoc%2FHushMessenger)**
+**[Add this HushMessenger fork to Morphe Manager](https://morphe.software/add-source?github=SpektrumArt%2FHushMessenger)**
 
 > [!IMPORTANT]
 > Keep your signing key. A patched update only installs over your copy when it's signed with the same key, and with the same key your sign-in and chats survive each update. See [Morphe's backup and keystore guide](https://github.com/MorpheApp/morphe-manager/blob/main/docs/backup-and-keystore.md).
 
 ## Install
 
-1. **Get the APK.** The current release, v0.33.0, patches Messenger 590.0.0.61.199. Download it from [APKMirror's 590.0.0.61.199 page](https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/). All four APK builds APKMirror had for that version on December 9 work, and [Supported Messenger builds](#supported-messenger-builds) lists them. Most phones should take a 360-480 dpi one, `348023523` or `348023597`. They're all arm64, so a 32-bit (armv7) phone stays on [v0.32.0](https://github.com/SysAdminDoc/HushMessenger/blob/v0.32.0/README.md#install) and Messenger 588 for now.
-2. **Add the source.** Open the link above on your phone with Morphe Manager (2.11.0 or newer) installed. Or in Manager open **Sources**, tap **+**, choose **Remote** and enter `github.com/SysAdminDoc/HushMessenger`. The card should show **146 patches** and **Signed by `4d8d c2b3 fbcd 3ab6`**, which is this project's key. If it shows an older version, tap its refresh button.
+1. **Get the APK.** This fork's test bundle is v0.33.1 for Messenger 590.0.0.61.199. Download it from [APKMirror's 590.0.0.61.199 page](https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/). All four APK builds APKMirror had for that version on December 9 work, and [Supported Messenger builds](#supported-messenger-builds) lists them. Most phones should take a 360-480 dpi one, `348023523` or `348023597`. They're all arm64, so a 32-bit (armv7) phone stays on [v0.32.0](https://github.com/SysAdminDoc/HushMessenger/blob/v0.32.0/README.md#install) and Messenger 588 for now.
+2. **Add the source.** Open the link above on your phone with Morphe Manager (2.11.0 or newer) installed. Or in Manager open **Sources**, tap **+**, choose **Remote** and enter `github.com/SpektrumArt/HushMessenger`. The card should show **147 patches** and **Signed by `c2d7 9e98 3dc5 344e`**, which is this fork's key. If it shows an older version, tap its refresh button.
 3. **Patch Messenger.** The default selection includes every switch. Six patches start unselected because they change the app itself with no switch to undo them (see [Patches without a switch](#patches-without-a-switch)). To add one, turn on **Settings > Advanced > Expert mode** in Manager and use **Choose patches**.
 4. **Keep one source.** Don't add the remote source and a local copy together, and don't mix in Messenger patches from other sources.
 
-Prefer a local source? Download [`patches-0.33.0.mpp`](https://github.com/SysAdminDoc/HushMessenger/releases/tag/v0.33.0) and add it through **Sources > + > Local**. It won't update itself. The `.mpp` file is a patch bundle, not a Messenger APK. Morphe Desktop 2.7.0 or newer can load the same source too.
+Prefer a local source? Download [`patches-0.33.1.mpp`](https://raw.githubusercontent.com/SpektrumArt/HushMessenger/main/artifacts/patches-0.33.1.mpp) and add it through **Sources > + > Local**. It won't update itself. The `.mpp` file is a patch bundle, not a Messenger APK. Morphe Desktop 2.7.0 or newer can load the same source too.
 
 There are Hush patch sources for other apps too: [Hushfacebook](https://github.com/SysAdminDoc/HushFacebook) for Facebook, [HushGram](https://github.com/SysAdminDoc/HushGram) for Instagram, [HushPine](https://github.com/SysAdminDoc/HushPine) for PineDrama, [HushPinterest](https://github.com/SysAdminDoc/HushPinterest) for Pinterest, [HushTelegram](https://github.com/SysAdminDoc/HushTelegram) for Telegram, [HushThreads](https://github.com/SysAdminDoc/HushThreads) for Threads, [Hushfeed](https://github.com/SysAdminDoc/HushFeed) for TikTok and [HushTumblr](https://github.com/SysAdminDoc/HushTumblr) for Tumblr. Each one is a separate source in Manager, so add only the ones for apps you patch.
 
@@ -179,3 +179,4 @@ Translations are welcome. A language is one tab-separated file in `extensions/me
 HushMessenger starts from the [Morphe patches template](https://github.com/MorpheApp/morphe-patches-template). Messenger hook definitions come from [De-Vanced](https://github.com/RookieEnough/De-Vanced), including its ReVanced contributions, and [Doom's patches](https://github.com/rushiranpise/morphe-patches), which also supplied the clone install's backup fix. The typed ad filter follows [Messenger Cleaner](https://github.com/N01-r0/messenger-cleaner-lsposed), with its MIT notice retained. The bubble eligibility anchor came from [ChatHeadEnabler](https://github.com/NeonOrbit/ChatHeadEnabler), and the emoji drawer anchor from ReVanced patches merge request !6833. The analytics upload services follow [MessengerEx](https://github.com/C10udburst/MessengerEx), with its MIT notice retained. The idea of keeping a message log from the notification follows [Messenger-Z](https://github.com/hyowonbernabe/Messenger-Z), with its own code written here. The permission approach is adapted from [Hushfacebook's shared-permission patch](https://github.com/SysAdminDoc/Hushfacebook/blob/15b8e9ed9315464a3e2d1a821b4e26ad47bbc28c/patches/src/main/kotlin/app/morphe/patches/facebook/coexist/SharedPermissions.kt). The [research snapshot](https://github.com/SysAdminDoc/HushMessenger/blob/015654380957d775f95b9f1c7871e91452d6216a/RESEARCH.md) compares Messenger patches across other projects, and [Hushfeed](https://github.com/SysAdminDoc/hushfeed) is another Hush patch project.
 
 GmsCore support comes from [Morphe's patches](https://github.com/MorpheApp/morphe-patches) by way of HushPinterest. Source is under [GPL-3.0](LICENSE), and [NOTICE](NOTICE) has the details, Morphe's own notice included. The app carries the same file under **App > Source and licenses**, so it's readable offline. HushMessenger is independent of Meta and Morphe.
+
