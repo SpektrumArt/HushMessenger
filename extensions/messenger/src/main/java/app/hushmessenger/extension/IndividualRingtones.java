@@ -416,7 +416,7 @@ public final class IndividualRingtones {
         } catch (IOException | RuntimeException error) {
             return false;
         } finally {
-            try { reader.release(); } catch (RuntimeException ignored) { }
+            try { reader.release(); } catch (IOException | RuntimeException ignored) { }
             if (temp != null) temp.delete();
         }
     }
@@ -431,3 +431,4 @@ public final class IndividualRingtones {
         waitingAt = 0;
     }
 }
+

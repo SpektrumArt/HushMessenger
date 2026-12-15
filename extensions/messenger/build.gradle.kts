@@ -195,7 +195,7 @@ android {
     defaultConfig {
         minSdk = 28
         targetSdk = 36
-        versionCode = 233
+        versionCode = 234
         versionName = project.version.toString()
         testInstrumentationRunner = "app.hushmessenger.extension.BuildTransportProbe"
     }
@@ -258,3 +258,4 @@ tasks.withType<Test>().configureEach {
         .withPropertyName("licenseNotice")
         .withPathSensitivity(PathSensitivity.RELATIVE)
 }
+
